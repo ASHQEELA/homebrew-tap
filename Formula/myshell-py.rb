@@ -13,12 +13,12 @@ class MyshellPy < Formula
   # Run `brew update-python-resources myshell-py` to fill in the packages below.
   resource "prompt-toolkit" do
     url "https://files.pythonhosted.org/packages/source/p/prompt_toolkit/prompt_toolkit-3.0.48.tar.gz"
-    sha256 "REPLACE"
+    sha256 "d6623ab0477a80df74e646bdbc93621143f5caf104206aa29294d53de1a03d90"
   end
 
   resource "wcwidth" do
     url "https://files.pythonhosted.org/packages/source/w/wcwidth/wcwidth-0.2.13.tar.gz"
-    sha256 "REPLACE"
+    sha256 "72ea0c06399eb286d978fdedb6923a9eb47e1c486ce63e9b4e64fc18303972b5"
   end
 
   def install
