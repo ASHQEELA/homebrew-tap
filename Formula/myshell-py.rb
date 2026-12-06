@@ -3,22 +3,22 @@ class MyshellPy < Formula
 
   desc "Unix-style shell written in Python, with a full-screen app and a guide called Pip"
   homepage "https://github.com/ASHQEELA/myshell"
-  url "https://files.pythonhosted.org/packages/source/m/myshell-py/myshell_py-0.6.0.tar.gz"
-  sha256 "5025b02b719ec26a57fb79940b54a8d8177f19f382313ef1d65bf2e6b5235a89"
+  url "https://files.pythonhosted.org/packages/source/m/myshell-py/myshell_py-0.7.2.tar.gz"
+  sha256 "92576800963061e10e08f88f768081f3421f0fe0409d76e62f2176a9d7788055"
   license :cannot_represent
 
   depends_on "python@3.13"
   depends_on "node" => :recommended # the full-screen app needs Node.js 20 or newer
 
-  # Run `brew update-python-resources myshell-py` to fill in the packages below.
+  # The workflow fills in the packages below from PyPI.
   resource "prompt-toolkit" do
-    url "https://files.pythonhosted.org/packages/source/p/prompt_toolkit/prompt_toolkit-3.0.48.tar.gz"
-    sha256 "d6623ab0477a80df74e646bdbc93621143f5caf104206aa29294d53de1a03d90"
+    url "https://files.pythonhosted.org/packages/7d/ea/39b988c938f75cb75d7045b5c69f8bfed47ee2152c8837fb403de29d6fb8/prompt_toolkit-3.0.53.tar.gz"
+    sha256 "9ec8a0ad96d5c56148b3f914aa79c1564c3fde5d2e6b876e7bc327e353cf8fa6"
   end
 
   resource "wcwidth" do
-    url "https://files.pythonhosted.org/packages/source/w/wcwidth/wcwidth-0.2.13.tar.gz"
-    sha256 "72ea0c06399eb286d978fdedb6923a9eb47e1c486ce63e9b4e64fc18303972b5"
+    url "https://files.pythonhosted.org/packages/26/a7/47de4acf6d05145685a9c8ac9de666af935a1cf491197e8add76d4c4f21d/wcwidth-0.9.6.tar.gz"
+    sha256 "17ed780897b9dcc95eb71324425b2bc0500a6f4d4f2461db6ac4fd212daa3f3c"
   end
 
   def install
