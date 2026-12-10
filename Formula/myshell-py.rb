@@ -3,8 +3,8 @@ class MyshellPy < Formula
 
   desc "Unix-style shell written in Python, with a full-screen app and a guide called Pip"
   homepage "https://github.com/ASHQEELA/myshell"
-  url "https://files.pythonhosted.org/packages/source/m/myshell-py/myshell_py-0.15.0.tar.gz"
-  sha256 "095151170e25630db34d8cb0d3873c19fd0e0416d56622a034b10bb90afc501f"
+  url "https://files.pythonhosted.org/packages/source/m/myshell-py/myshell_py-0.16.0.tar.gz"
+  sha256 "7fb8d9f8bb5d0d2ae500dd545c55b193ef646e7d4cf3fae0cda05614e7978508"
   license :cannot_represent
 
   depends_on "python@3.13"
